@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geo Explorers - Year 3 Geography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Geo Explorers home">
+      <span class="brand-icon" aria-hidden="true">🌍</span>
+      <span>Geo Explorers</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#learn">Learn</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+    <span class="age-badge">Ages 7–8</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YEAR 3 GEOGRAPHY</p>
+        <h1>Let’s Explore<br><span>Our World!</span></h1>
+        <p class="intro">Discover amazing places, read maps and learn how to care for our planet.</p>
+        <a class="start-button" href="#learn">Start Exploring <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="hero-art" aria-label="Illustration of Earth in space">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <span class="spark spark-one">✦</span>
+        <span class="spark spark-two">✦</span>
+        <span class="spark spark-three">✦</span>
+        <div class="earth">
+          <span class="land land-one"></span>
+          <span class="land land-two"></span>
+          <span class="land land-three"></span>
+        </div>
+        <div class="compass">
+          <span>N</span>
+          <div class="compass-arrow">▲</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="learning" id="learn">
+      <div class="section-heading">
+        <p class="eyebrow">TODAY'S ADVENTURE</p>
+        <h2>What will you discover?</h2>
+      </div>
+
+      <div class="card-grid">
+        <article class="lesson-card card-blue">
+          <div class="card-icon" aria-hidden="true">🧭</div>
+          <span class="lesson-number">01</span>
+          <h3>Map Skills</h3>
+          <p>Learn directions and use map symbols to find places.</p>
+          <button class="card-button" type="button" data-topic="Map Skills">Explore</button>
+        </article>
+
+        <article class="lesson-card card-yellow">
+          <div class="card-icon" aria-hidden="true">🏔️</div>
+          <span class="lesson-number">02</span>
+          <h3>Land &amp; Sea</h3>
+          <p>Discover mountains, rivers, oceans and continents.</p>
+          <button class="card-button" type="button" data-topic="Land &amp; Sea">Explore</button>
+        </article>
+
+        <article class="lesson-card card-green">
+          <div class="card-icon" aria-hidden="true">🌱</div>
+          <span class="lesson-number">03</span>
+          <h3>Looking After Earth</h3>
+          <p>Find simple ways to protect our environment.</p>
+          <button class="card-button" type="button" data-topic="Looking After Earth">Explore</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="map-activity" id="map-activity" aria-labelledby="mapTitle">
+      <div class="section-heading">
+        <p class="eyebrow">WORLD EXPLORER CHALLENGE</p>
+        <h2 id="mapTitle">Can you name these countries?</h2>
+        <p class="map-instructions">Click a numbered spot, then choose its country from the word bank. You have 5 tries for each spot.</p>
+      </div>
+
+      <div class="map-card">
+        <svg class="world-map" viewBox="0 0 1000 500" role="group" aria-labelledby="worldMapTitle worldMapDescription">
+          <title id="worldMapTitle">World map with ten numbered country markers</title>
+          <desc id="worldMapDescription">An illustrated map of the world. Numbered markers show places in North America, South America, Europe, Africa and Asia.</desc>
+          <rect class="map-ocean" x="0" y="0" width="1000" height="500" rx="24"></rect>
+          <g class="continents">
+            <path d="M75 100 L112 72 163 61 197 77 219 68 244 91 265 98 273 120 301 135 296 157 276 165 274 184 253 192 245 213 222 224 207 243 192 239 184 221 162 215 147 197 128 192 119 171 101 164 93 141 75 132Z"></path>
+            <path d="M232 221 L253 225 270 239 282 258 300 268 294 285 280 285 273 271 257 266 248 251 235 244Z"></path>
+            <path d="M292 275 L321 266 349 278 365 301 375 330 369 361 356 385 348 418 331 452 318 432 316 403 303 377 301 350 289 327 284 300Z"></path>
+            <path d="M255 49 L278 40 301 47 311 61 300 73 279 72 265 64Z"></path>
+            <path d="M433 119 L452 109 470 114 480 126 470 137 453 136 443 130Z"></path>
+            <path d="M456 144 L477 138 492 150 497 167 489 177 475 171 465 160Z"></path>
+            <path d="M470 174 L493 169 510 181 518 205 509 228 502 254 490 280 481 309 465 331 452 315 455 290 447 267 450 242 441 220 448 198 447 182Z"></path>
+            <path d="M492 113 L519 96 552 92 575 82 606 87 626 77 664 83 696 74 733 83 766 78 803 91 846 96 875 115 906 126 922 145 905 160 878 162 858 176 830 176 808 190 786 189 769 202 750 197 735 214 715 207 702 220 688 207 671 216 650 205 630 211 610 198 590 203 574 191 551 195 539 179 520 176 507 159 490 149Z"></path>
+            <path d="M591 200 L609 197 624 207 630 222 627 242 620 259 612 250 608 233 599 222Z"></path>
+            <path d="M643 207 L661 205 674 218 680 238 672 263 663 281 654 270 650 248 641 231Z"></path>
+            <path d="M678 207 L688 210 693 221 688 231 680 225Z M706 234 L713 230 718 237 715 246 709 245Z M727 245 L735 242 740 250 737 258 730 255Z M741 259 L747 256 751 264 746 270Z"></path>
+            <path d="M797 310 L824 304 845 316 850 332 840 343 815 340 799 329Z"></path>
+          </g>
+          <g class="map-markers">
+            <g class="map-marker" transform="translate(255 235)" role="button" tabindex="0" data-number="1" aria-label="Select map spot 1" aria-pressed="false"><circle r="16"></circle><text y="6">1</text></g>
+            <g class="map-marker" transform="translate(338 337)" role="button" tabindex="0" data-number="2" aria-label="Select map spot 2" aria-pressed="false"><circle r="16"></circle><text y="6">2</text></g>
+            <g class="map-marker" transform="translate(470 240)" role="button" tabindex="0" data-number="3" aria-label="Select map spot 3" aria-pressed="false"><circle r="16"></circle><text y="6">3</text></g>
+            <g class="map-marker" transform="translate(486 181)" role="button" tabindex="0" data-number="4" aria-label="Select map spot 4" aria-pressed="false"><circle r="16"></circle><text y="6">4</text></g>
+            <g class="map-marker" transform="translate(662 215)" role="button" tabindex="0" data-number="5" aria-label="Select map spot 5" aria-pressed="false"><circle r="16"></circle><text y="6">5</text></g>
+            <g class="map-marker" transform="translate(713 239)" role="button" tabindex="0" data-number="6" aria-label="Select map spot 6" aria-pressed="false"><circle r="16"></circle><text y="6">6</text></g>
+            <g class="map-marker" transform="translate(651 245)" role="button" tabindex="0" data-number="7" aria-label="Select map spot 7" aria-pressed="false"><circle r="16"></circle><text y="6">7</text></g>
+            <g class="map-marker" transform="translate(471 151)" role="button" tabindex="0" data-number="8" aria-label="Select map spot 8" aria-pressed="false"><circle r="16"></circle><text y="6">8</text></g>
+            <g class="map-marker" transform="translate(521 161)" role="button" tabindex="0" data-number="9" aria-label="Select map spot 9" aria-pressed="false"><circle r="16"></circle><text y="6">9</text></g>
+            <g class="map-marker" transform="translate(621 225)" role="button" tabindex="0" data-number="10" aria-label="Select map spot 10" aria-pressed="false"><circle r="16"></circle><text y="6">10</text></g>
+          </g>
+        </svg>
+
+        <div class="word-bank" aria-label="Country word bank">
+          <strong>Country word bank:</strong>
+          <button class="country-choice" type="button" data-country="Ghana">Ghana</button>
+          <button class="country-choice" type="button" data-country="Brazil">Brazil</button>
+          <button class="country-choice" type="button" data-country="UK">UK</button>
+          <button class="country-choice" type="button" data-country="Mexico">Mexico</button>
+          <button class="country-choice" type="button" data-country="Nepal">Nepal</button>
+          <button class="country-choice" type="button" data-country="Philippines">Philippines</button>
+          <button class="country-choice" type="button" data-country="India">India</button>
+          <button class="country-choice" type="button" data-country="Pakistan">Pakistan</button>
+          <button class="country-choice" type="button" data-country="Poland">Poland</button>
+          <button class="country-choice" type="button" data-country="France">France</button>
+        </div>
+        <p id="mapFeedback" class="map-feedback" role="status" aria-live="polite">Click a numbered map spot, then choose its country. You have 5 tries for each spot.</p>
+
+        <div class="map-answer-grid">
+          <label class="map-answer" data-number="1">
+            <span class="answer-arrow"><span>1</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 1</span>
+            <input type="text" name="country-1" aria-label="Write the country at spot 1" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="2">
+            <span class="answer-arrow"><span>2</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 2</span>
+            <input type="text" name="country-2" aria-label="Write the country at spot 2" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="3">
+            <span class="answer-arrow"><span>3</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 3</span>
+            <input type="text" name="country-3" aria-label="Write the country at spot 3" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="4">
+            <span class="answer-arrow"><span>4</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 4</span>
+            <input type="text" name="country-4" aria-label="Write the country at spot 4" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="5">
+            <span class="answer-arrow"><span>5</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 5</span>
+            <input type="text" name="country-5" aria-label="Write the country at spot 5" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="6">
+            <span class="answer-arrow"><span>6</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 6</span>
+            <input type="text" name="country-6" aria-label="Write the country at spot 6" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="7">
+            <span class="answer-arrow"><span>7</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 7</span>
+            <input type="text" name="country-7" aria-label="Write the country at spot 7" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="8">
+            <span class="answer-arrow"><span>8</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 8</span>
+            <input type="text" name="country-8" aria-label="Write the country at spot 8" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="9">
+            <span class="answer-arrow"><span>9</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 9</span>
+            <input type="text" name="country-9" aria-label="Write the country at spot 9" autocomplete="off">
+          </label>
+          <label class="map-answer" data-number="10">
+            <span class="answer-arrow"><span>10</span> ↑</span>
+            <span class="answer-pen" aria-hidden="true">✏️</span>
+            <span class="answer-label">Country at spot 10</span>
+            <input type="text" name="country-10" aria-label="Write the country at spot 10" autocomplete="off">
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz" id="quiz">
+      <div class="quiz-card">
+        <div class="quiz-heading">
+          <span class="quiz-badge" aria-hidden="true">★</span>
+          <div>
+            <p class="eyebrow">QUICK CHALLENGE</p>
+            <h2>Geography Quiz</h2>
+          </div>
+        </div>
+
+        <div class="difficulty-picker" role="group" aria-label="Choose quiz difficulty">
+          <span class="difficulty-label">Choose your level:</span>
+          <div class="difficulty-buttons">
+            <button class="difficulty-button easy" type="button" data-level="easy" aria-pressed="true">Easy</button>
+            <button class="difficulty-button medium" type="button" data-level="medium" aria-pressed="false">Medium</button>
+            <button class="difficulty-button hard" type="button" data-level="hard" aria-pressed="false">Hard</button>
+          </div>
+        </div>
+
+        <div class="question-box">
+          <p class="question-count">Question <span id="questionNumber">1</span> of <span id="questionTotal">3</span></p>
+          <h3 id="questionText">Which direction does the sun rise?</h3>
+          <div class="answers" id="answers">
+            <button type="button" data-answer="East">East</button>
+            <button type="button" data-answer="West">West</button>
+            <button type="button" data-answer="North">North</button>
+          </div>
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reflection" aria-labelledby="reflectionTitle">
+      <div class="reflection-card">
+        <p class="eyebrow">YOUR TURN</p>
+        <h2 id="reflectionTitle">What have you learnt?</h2>
+        <label for="learningNotes">Write or draw a note about something new you discovered.</label>
+        <textarea id="learningNotes" rows="5" placeholder="I learnt that..."></textarea>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Education is the best for children</p>
+  </footer>
+
+  <dialog id="topicDialog">
+    <button class="close-dialog" type="button" aria-label="Close">×</button>
+    <p class="eyebrow">GEO EXPLORER TIP</p>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogText"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
